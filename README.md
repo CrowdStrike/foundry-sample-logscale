@@ -20,6 +20,10 @@ The app includes:
 - Examples of both FalconPy Service Class and Uber Class approaches
 - Support for custom fields via JSON
 
+The UI page is a form that sends one event to the ingest function and lists the events it finds in LogScale:
+
+[![The Ingest Custom Data into LogScale page, with fields for event type, severity, description, and additional JSON fields](app_docs/logscale-data-ingestion.png)](app_docs/logscale-data-ingestion.png)
+
 > [!NOTE]
 > Each Foundry app gets its own dedicated LogScale repository. The repository is automatically created when you add a saved search, write to LogScale from app context (workflow or function), create a lookup file, or create a parser. All data ingested through this app (UI, workflow, or direct API calls) is stored in the app's LogScale repository.
 

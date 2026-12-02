@@ -31,6 +31,8 @@ After installing this app:
    - **Additional Fields** (optional): JSON format for custom attributes
 3. Click **Submit Data**
 
+![The Ingest Custom Data into LogScale page, with fields for event type, severity, description, and additional JSON fields](logscale-data-ingestion.png)
+
 The function automatically adds a timestamp and ingests your data into the Foundry LogScale repository.
 
 **Recent Ingested Data**: Below the form, the app displays the last 10 events from the past hour, showing:

@@ -19,6 +19,13 @@ This sample app demonstrates how to:
 * **UI Page** - Web form for manual data submission with fields for event type, severity, description, and custom JSON attributes
 * **Workflow** - On-demand workflow demonstrating how to call the ingest function from within a workflow
 
+## Prerequisites
+
+- **Falcon Foundry, Falcon Insight, Falcon Next-Gen SIEM, or Charlotte Agentic SOAR.** Any one of these [lets you install Foundry apps](https://docs.crowdstrike.com/access?ft:originId=y3b1305d). The base [execution entitlement tier](https://docs.crowdstrike.com/access?ft:originId=oe5fed33) includes 10,000 action executions a month.
+- **Falcon Next-Gen SIEM.** You need it to search the ingested events in **Next-Gen SIEM > Advanced event search**. The app's own page shows recent events without it.
+- **Scopes.** The app asks for `app-logs:write` so its function can write events to the app's LogScale repository, and `app-logs:read` so its page can query the recent events. It needs no API client.
+- **Roles.** Installing needs App User, App Developer, or Falcon Administrator. The app defines no roles of its own, so anyone in your CID can open the page and run the workflow.
+
 ## Usage
 
 After installing this app:
